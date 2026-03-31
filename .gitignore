@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+.DS_Store
+outputs/
+
+AI-research-SKILLs/
+AutoResearchClaw/
+EvoScientist/
+agent-research-skills/
+ai-scientist/
+claude-scientific-skills/
